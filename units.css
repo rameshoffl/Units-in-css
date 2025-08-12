@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: aqua;
+    height: 200px;
+}
+
+.outer{
+    /*height: 400px;
+    width: 900px;*/
+    background-color: red;
+    border: 3px solid black;
+}
+.outer>.inner{
+    color: black;
+    height: 50%;
+    width: 50%;
+    background-color: brown;
+    border: 3px solid black;
+    border-radius: 10px;
+}
